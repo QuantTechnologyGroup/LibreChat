@@ -2,6 +2,7 @@
   "name": "LibreChat",
   "version": "v0.8.3",
   "description": "",
+  "ciSmoke": "1",
   "packageManager": "npm@11.10.0",
   "workspaces": [
     "api",
